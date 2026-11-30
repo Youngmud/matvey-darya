@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600&family=Marck+Script&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=5">
   <noscript><style>.gate{display:none!important}#invitation[hidden]{display:block!important}</style></noscript>
 </head>
 <body>
@@ -29,6 +29,7 @@
   </button>
 
   <div class="invitation" id="invitation" hidden>
+    <div class="hands" aria-hidden="true"></div>
     <div class="scroll">
 
       <!-- Обложка -->
@@ -37,7 +38,6 @@
           <img src="images/couple.jpg" alt="Матвей и Дарья">
         </figure>
         <div class="cover__copy">
-          <p class="eyebrow">Наша история</p>
           <h1 class="names">
             <span>Матвей</span>
             <span class="names__amp">&amp;</span>
@@ -52,7 +52,7 @@
 
       <!-- Обращение -->
       <section class="section paper" id="letter" aria-labelledby="letter-title">
-        <h2 class="script-title" id="letter-title">Дорогие гости!</h2>
+        <h2 class="letter-title" id="letter-title">Дорогие гости!</h2>
         <div class="letter">
           <p>В нашей жизни наступает особенный момент — день, когда две истории становятся одной, а впереди открывается новая глава под названием «Семья».</p>
           <p>Мы хотим разделить этот важный день с людьми, которые дороги нашим сердцам.</p>
@@ -184,38 +184,20 @@
 
         <div class="looks">
           <figure class="look reveal">
-            <svg viewBox="0 0 160 240" aria-hidden="true">
-              <path fill="#6d7348" d="M80 28c8 0 14 8 14 16s-6 14-14 14-14-6-14-14 6-16 14-16z"/>
-              <path fill="#8a9360" d="M48 78c6-16 18-24 32-24s26 8 32 24l14 70c2 12-6 22-18 24l-8 48H60l-8-48c-12-2-20-12-18-24z"/>
-              <path fill="#f4efe4" d="M68 86h24l4 18H64z"/>
-            </svg>
-            <figcaption>Оливковое платье</figcaption>
+            <span class="look__photo" style="--x: 0%"></span>
+            <figcaption>Шоколадный и мокко</figcaption>
           </figure>
           <figure class="look reveal">
-            <svg viewBox="0 0 160 240" aria-hidden="true">
-              <path fill="#c4a27a" d="M80 28c8 0 14 8 14 16s-6 14-14 14-14-6-14-14 6-16 14-16z"/>
-              <path fill="#d8c4a4" d="M46 82c8-18 20-26 34-26s26 8 34 26c10 28 16 58 16 78 0 10-8 16-16 16h-8l-2 36H56l-2-36h-8c-8 0-16-6-16-16 0-20 6-50 16-78z"/>
-              <path fill="#f7f1e8" d="M70 88c4 10 16 10 20 0 2 14-4 24-10 24s-12-10-10-24z"/>
-            </svg>
-            <figcaption>Платье в оттенке капучино</figcaption>
+            <span class="look__photo" style="--x: 29%"></span>
+            <figcaption>Мокко и капучино</figcaption>
           </figure>
           <figure class="look reveal">
-            <svg viewBox="0 0 160 240" aria-hidden="true">
-              <path fill="#4a3428" d="M80 26c9 0 15 8 15 16s-6 14-15 14-15-6-15-14 6-16 15-16z"/>
-              <path fill="#5c4030" d="M46 78l14-8 20 10 20-10 14 8v78H46z"/>
-              <path fill="#f6f0e6" d="M72 84h16l6 34H66z"/>
-              <path fill="#3d291c" d="M58 154h18v58H58zm26 0h18v58H84z"/>
-            </svg>
-            <figcaption>Шоколадный костюм</figcaption>
+            <span class="look__photo" style="--x: 64%"></span>
+            <figcaption>Шампань и шалфей</figcaption>
           </figure>
           <figure class="look reveal">
-            <svg viewBox="0 0 160 240" aria-hidden="true">
-              <path fill="#8c6244" d="M80 26c9 0 15 8 15 16s-6 14-15 14-15-6-15-14 6-16 15-16z"/>
-              <path fill="#a67c52" d="M46 78l14-8 20 10 20-10 14 8v78H46z"/>
-              <path fill="#f3e6d4" d="M72 84h16l6 34H66z"/>
-              <path fill="#6b4632" d="M58 154h18v58H58zm26 0h18v58H84z"/>
-            </svg>
-            <figcaption>Костюм в оттенке мокко</figcaption>
+            <span class="look__photo" style="--x: 86%"></span>
+            <figcaption>Оливковый и молочный</figcaption>
           </figure>
         </div>
 
